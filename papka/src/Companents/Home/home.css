@@ -1,0 +1,103 @@
+.home-container {
+  display: flex;
+  background-color: #0a2b63;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.sidebar {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 18px;
+  margin-top: 40px;
+}
+
+.sidebar p {
+  color: #9ca3af;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.sidebar p.active {
+  color: white;
+  font-weight: bold;
+}
+
+.sidebar p:hover {
+  color: #facc15;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding-left: 40px;
+}
+
+.car-card {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.car-image {
+  width: 250px;
+  object-fit: contain;
+}
+
+.car-info {
+  max-width: 250px;
+}
+
+.car-info h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.car-info h1 {
+  font-size: 50px;
+  margin: 0;
+}
+
+.price {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.month {
+  font-size: 14px;
+  color: #d1d5db;
+  margin: 4px 0;
+}
+
+.booking-btn {
+  margin-top: 20px;
+  background-color: #f59e0b;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  color: #fff;
+  transition: background 0.3s;
+}
+
+.booking-btn:hover {
+  background-color: #d97706;
+}
+
+.car-details {
+  max-width: 300px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+

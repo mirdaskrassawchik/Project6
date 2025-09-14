@@ -1,0 +1,271 @@
+.booking-page {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.booking-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  left: 0;
+  background: none;
+  border: none;
+  font-size: 32px;
+  cursor: pointer;
+  color: #333;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+}
+
+.close-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.booking-header h1 {
+  text-align: center;
+  flex: 1;
+  margin: 0;
+  color: #333;
+}
+
+.booking-container {
+  display: flex;
+  justify-content: center;
+}
+
+.booking-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.car-title {
+  color: #333;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.5rem;
+}
+
+.date-section {
+  margin-bottom: 20px;
+}
+
+.date-block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.date-info {
+  text-align: left;
+}
+
+.date-day {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.day-of-week {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.time-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.time {
+  font-weight: bold;
+}
+
+.time-check {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 10px 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.location-icon {
+  font-size: 1.2rem;
+}
+
+.location-select {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 8px;
+  width: 100%;
+  background-color: white;
+}
+
+.rental-days {
+  text-align: center;
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #e9ecef;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.days-count {
+  font-size: 1.5rem;
+  color: #17347C;
+}
+
+.days-text {
+  margin-left: 5px;
+  color: #495057;
+}
+
+.datetime-inputs {
+  margin-bottom: 20px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #555;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.price-section {
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+  margin-bottom: 20px;
+}
+
+.daily-price {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.price-amount {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #17347C;
+}
+
+.price-currency {
+  margin-left: 5px;
+  color: #666;
+}
+
+.total-price {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.confirm-booking-btn {
+  background: #17347C;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%;
+  font-weight: bold;
+}
+
+.confirm-booking-btn:hover {
+  background: #1a3f8f;
+}
+
+.booking-confirmed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 60vh;
+}
+
+.success-icon {
+  font-size: 4rem;
+  color: #28a745;
+  margin-bottom: 20px;
+  animation: scaleUp 0.5s ease-in-out;
+}
+
+.booking-confirmed h2 {
+  color: #28a745;
+  margin-bottom: 15px;
+}
+
+.booking-confirmed p {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+@keyframes scaleUp {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .booking-page {
+    padding: 10px;
+  }
+  
+  .booking-card {
+    padding: 15px;
+  }
+  
+  .date-block {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
+
